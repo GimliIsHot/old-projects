@@ -1,0 +1,244 @@
+<html>
+
+<body>
+	<header>
+	<ul class="satura_raditajs">
+		<li><a href="https://pieklustamiba.varam.gov.lv/#t%C4%ABmek%C4%BCviet%C5%86u-nov%C4%93rt%C4%93juma-instrukcija">Home</a></li>
+		<li><a href="file:///C:/Users/Daniels/Desktop/TabFunkcija.html">Info</a></li>
+		<li><a href="">Address</a></li>
+		<li><a href="">About Us</a></li>
+		<li><a href="">Contacts</a></li>	
+		<li id="dropdown"><button type="button">Dropdown</button>
+				<div class="dropdown-content">
+				    <a href="#">Link 1</a>
+				    <a href="#">Link 2</a>
+				    <a href="#">Link 3</a>
+				</div>
+	</li>
+	</ul>
+</header>
+<div class="allbuttons">
+	<div class="buttons">
+		<button type="button">Button1</button>
+		<button type="button">Button2</button>
+		<button type="button">Button3</button>
+		<button type="button">Button4</button>
+		<button type="button">Button5</button>
+	</div>				
+	<div class="buttons">
+		<button type="button">Button6</button>
+		<button type="button">Button7</button>
+		<button type="button">Button8</button>
+		<button type="button">Button9</button>
+		<button type="button">Button10</button>
+	</div>
+</div>
+
+<div class="cookie_container">
+	<div class="cookies">
+		<p>Mūsu saite izmanto sīkdatnes, lai nodrošinātu ērtu izmantošanu.</p>
+		<a href="https://www.internetcookies.com/about-cookies/">Vairāk informācijas</a>
+			<div class="buttons_cookies">
+				<button id="piekritu">Piekrītu</button>
+			</div>
+	</div>
+</div>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"7baa677c70874c8d9640b4d49e3f7aec","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+<style>
+	.cookie_container
+	{
+		position: fixed;
+		bottom: 0;
+		width: 100%;
+	}
+	.cookies
+	{
+		background-color: dimgray;
+		justify-content: center;
+		display: flex;
+		align-items: center;
+	}
+	#piekritu
+	{
+		background-color: darkred;
+	}
+
+	body
+	{
+		background: #333;
+		margin: 0;
+		padding: 0;
+	}
+
+	#dropdown
+	{
+		position: relative;
+	}
+
+	.dropdown-content a
+	{
+		background-color: rgb(90, 90, 90);
+		float: none;
+		color: #fff;
+		padding: 12px 16px;
+		text-decoration: none;
+		display: block;
+		margin-left: -25px;
+		min-width: 250px;
+		text-align: left;
+		border-radius: 5%;
+		margin-top: 5px;
+	}
+	.dropdown-content
+	{
+		position: absolute;
+		display: none;
+		top: 100%;
+		left: 0;
+		margin-top: 10px;
+	}
+	#dropdown:focus-within .dropdown-content,
+    #dropdown:hover .dropdown-content 
+    {
+      display: block;
+    }
+
+	.buttons
+	{
+		display: flex;
+		flex-direction: column;
+	}
+	.allbuttons
+	{
+		display: flex;
+		justify-content: center;
+	}
+	button
+	{
+		background-color: rgb(90, 90, 90);
+		color: #fff;
+		padding: 12px;
+		width: 250px;
+		height: 70px;					
+		font-size: 20px;
+		border-radius: 5%;
+		margin-top: 30px;
+		margin-right: 50px;
+		margin-left: 50px;
+		font-family: helvetica;
+		transition: font-size 0.5s ease, background-color 0.5s ease, padding 0.5s ease;
+		border: none;
+	}
+	header
+	{
+		background-color: rgb(70, 70,70);
+		margin-bottom: auto;
+		height: 200px;
+	}
+	ul
+	{	
+		justify-content: center;
+		display: flex;
+		list-style-type: none;
+	}
+	li
+	{
+		margin-top: 50px;
+		background-color: rgb(90, 90, 90);
+		height: 50px;
+	    width: 200px;
+	    text-align: center;
+	    margin-right: 35px;
+		border-radius: 2.5%;
+		font-family: helvetica;
+		font-size: 35px;
+		padding: 25px;
+		transition: font-size 0.5s ease, background-color 0.5s ease, height 0.5s ease, width 0.5s ease;
+	}
+	a 
+	{
+		color: #fff;
+		margin: auto;
+		text-decoration: none;
+		font-family: helvetica;
+	}
+	li:hover
+	{
+		height: 55px;
+	    width: 210px;
+		font-size: 38px;
+		background-color: rgb(130, 130, 130);
+	}
+	button:hover
+	{
+		background-color: rgb(130, 130, 130);
+		font-size: 22px;
+		padding: 14px;
+	}
+	*:focus 
+	{
+  	outline: 2px solid #010101;
+	}
+</style>
+
+<script>
+
+	/* space bar function WORKS*/
+	document.addEventListener('keydown', function(event) 
+	{
+  	if (event.keyCode === 32) 
+  	{
+    event.preventDefault();
+    const focusedElement = document.activeElement;
+    if (focusedElement.tagName === 'A' || focusedElement.tagName === 'BUTTON') 
+    {
+      focusedElement.click();
+    }
+  }
+});
+
+
+	/* copy page function WORKS*/
+	document.addEventListener('keydown', function(event) 
+	{
+    	if (event.ctrlKey && event.key === 'l')
+	    {
+	        event.preventDefault();
+	        var copytext = window.location.href;
+	        var tempInput = document.createElement('input');
+        	tempInput.value = copytext;
+        	document.body.appendChild(tempInput);
+        	tempInput.select();
+	        document.execCommand('copy');
+        	document.body.removeChild(tempInput);
+        	console.log("NIGERIA IS WORKING");
+	    }
+    }); 
+    /*refresh page function WORKS*/
+    document.addEventListener('keydown', function(event) 
+	{
+  		if (event.ctrlKey && (event.key.toLowerCase() === 'r' || event.keyCode == 116))
+  		{
+  			event.preventDefault();
+  			window.location.reload();
+  			console.log("NIGERIA IS WORKING");
+  		}
+  	});
+    /* open previous closed page  WORKS*/
+  	document.addEventListener('keydown', function(event)
+  	{
+  		if(event.ctrlKey && event.shiftKey && event.key.toLowerCase() === 't')
+  		{
+  			event.preventDefault();
+  			window.history.back();
+  			console.log("NIGERIA IS WORKING");
+  		}
+  	});
+
+
+</script>
+
+</html>

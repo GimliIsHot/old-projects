@@ -1,0 +1,88 @@
+<html>
+
+<head>
+	<link href="https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css" rel="stylesheet">
+	<style>
+		body
+		{
+			background: dimgrey;
+			margin: 0;
+			padding: 0;
+		}
+		.container
+		{
+			background-color: #333;
+			position:absolute;
+			width:100%;
+			bottom:0px;
+			justify-content: center;
+			display: flex;
+			height: 100px;
+		}
+		p
+		{
+			font-size: 25px;
+			margin-top: 35px;
+			font-family: Arial;
+			color: #fff;
+		}
+		a 
+		{
+			font-size: 25px;
+			padding: 10px;
+			font-family: Arial;
+			margin-top: 25px;
+			text-decoration: none;
+			color: #1E90FF;
+			font-weight: bold;
+			transition: font-size 0.5s ease, margin-top 0.5s ease;
+		}
+		a:hover
+		{
+			font-size: 28px;
+			margin-top: 23px;
+		}
+		.cookie_banner
+		{
+			display: flex;
+			justify-content: center;
+		}
+		.agree
+		{
+			cursor: pointer;
+			width: 150px;
+			height: 50px;	
+			font-family: Arial;
+			background-color: #1E90FF;
+			font-size: 15px;
+			color: #fff;
+			border: 3px solid white;
+			border-radius: 5px;
+			margin-top: 25px;
+			transition: font-size 0.5s ease, background-color 0.5s ease, height 0.5s ease, width 0.5s ease;
+		}
+		.agree:hover
+		{
+			width: 150px;
+			height: 50px;
+			background-color: #483D8B;
+			font-size: 30px;
+		}
+
+	</style>
+</head>
+
+<body>
+	<div class="container">
+		<div class="cookie_banner">
+			<p>Our site uses cookies to ensure convenient use.</p>
+			<a href="https://www.internetcookies.com/about-cookies/">More information.</a>
+			<button class="agree">I agree</button>
+		</div>
+	</div>
+	<input type="month" id="start" name="start" min="1870-01" max="2024-01" value="1870-01" />
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"7baa677c70874c8d9640b4d49e3f7aec","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+</body>
+
+</html>

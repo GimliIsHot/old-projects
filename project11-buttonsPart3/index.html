@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body">
+    <h1>PLZ LIECIET 10 BALLES</h1>
+    <div>
+        <button id="button1" onclick="changecolor('box1', 'yellow', false)" class="button">poga 1</button>
+        <button id="button2" onclick="izdevasfunkcija('box2')" class="button">poga 2</button>
+        <button id="button3" onclick="changeToInvisible('box3')" class="button">poga 3</button>
+        <button id="button4" onclick="swapInvisible('box4')" class="button">poga 4</button>
+        <button id="button5" onclick="changecolor('box5', '', true)" class="button">poga 5</button>
+        <button id="button6" onclick="timer('box6', true, 3000)" class="button">poga 6</button>
+    </div>
+    <div class="boxes">
+        <div id="box1" class="box">.</div>
+        <div id="box2" class="box">neizvdevas</div>
+        <div id="box3" class="box">.</div>
+    </div>
+    <div class="boxes">
+        <div id="box4" class="box">.</div>
+        <div id="box5" onmouseenter="BoxTimer('box5', true, 1000)" onmouseleave="BoxTimer('box5', false, 1000)" class="box">0</div>
+        <div id="box6" class="box">0</div>
+    </div>
+    <button id="button7" class="button" onclick="changeEverything()">poga 7</button>
+    <br><input type="text" id="textInput" onkeypress="copyTo('textInput','textDisplay')" placeholder="Teksts"><br>
+    <strong id="textDisplay"></strong>
+</body>
+<footer>
+</footer>
+</html>
+</html>

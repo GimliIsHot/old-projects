@@ -1,0 +1,81 @@
+#iesniegt
+{
+    background-color: brown;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    font-size: 18px;
+    height: 25px;
+    width: 190px;
+}
+#iesniegt:hover
+{
+background-color: green;
+border: 1px solid white;
+}
+
+.container i
+{
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: #fff;
+    height: 25px;
+    width: 25px;
+    line-height: 1.2;
+    text-align: center;
+}
+.item_container
+{
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 550px;
+    height: 550px;
+}
+.margin
+{
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+.container
+{
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    background-color: burlywood;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 5px;
+    box-shadow: 20px 20px 50px black;
+    
+}
+.container #mans_tituls
+{
+    align-self: center;
+}
+
+
+/*visiem html elementiem pēc noklusējuma nostādam "helvetica" teksta fontu boldā, ar melnu krāsu un 20 pikseļu izmēru*/
+*
+{
+    font-family:Helvetica;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/*Aizmugurējam lapas fonam uzstādam pelēku krāsu*/
+body
+{
+    background-color: grey;
+}
+.input_box
+{
+    width: 120px;
+    border: 1px solid black;
+    border-radius: 4px;
+}

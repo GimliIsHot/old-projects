@@ -1,0 +1,33 @@
+body {
+    background-image: linear-gradient(to right top, #461933,
+    #44263f, #423147, #413b4d, #444450, #4d5363, #546476,
+    #5a7588, #5395ae, #3db8ce, #0fdbe4, #00ffef);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+}
+
+.all_buttons 
+{
+    display: flex;
+    justify-content: center;
+}
+.button1 {
+    border-radius: 5%;
+    padding: 10px;
+    font-size: 20px;
+    background-color: darkred;
+    color: white;
+    cursor: pointer;
+    font-family: Helvetica;
+    width: 140px;
+}
+
+

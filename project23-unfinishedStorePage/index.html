@@ -1,0 +1,153 @@
+<html>
+
+<body>
+	<header class="header">
+			<img class="MYPICTURE" src="C:\Users\User\Desktop\jtv.png">
+				<ul class="navbar">
+					<li><a href="">Home</a></li>
+					<li><a href="">About Us</a></li>
+					<li><a href="">Diary</a></li>
+				</ul>
+	</header>
+	<footer class="footer">
+				<div class="column1">
+					<h1>Social Media</h1>
+					<a href="">Facebook</a>
+					<a href="">Instagram</a>
+					<a href="">Twitter</a>
+				</div>
+
+				<div class="column2">
+					<h1>Contacts</h1>
+					<a href="">Phone Number: </a>
+					<a href="">E-Mail:</a>
+				</div>
+
+				<div class="column3">
+					<h1 href="">Address</h1>
+					<a href="">Meiju ceļš 9</a>
+					<a href="">Jelgava</a>
+					<a href="">LV-3007</a>
+				</div>
+	</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"7baa677c70874c8d9640b4d49e3f7aec","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+<style>
+
+	body
+	{
+		min-height: 200vh;
+		display: flex;
+		flex-direction: column;
+		height: auto;
+		background: #333;
+		margin: 0;
+		padding: 0;
+	}
+	.navbar
+	{
+		list-style-type: none;
+		display: flex;
+		margin: auto;
+	}
+	.navbar li
+	{
+		height: 100px;
+	    width: 300px;
+	    background: #333;
+	    margin-left: 5px;
+	    border-radius: 5%;
+	    display: flex; 
+	}
+	.navbar a
+	{
+		color: #fff;
+		font-family: helvetica;
+		font-size: 40px;
+		text-decoration: none;
+		margin: auto;
+	}
+
+
+	header
+	{
+		background-color: #696969;
+		height: 200px;
+		display: flex;
+	}
+	.footer
+	{
+		margin-top: auto;
+		background-color: #696969;
+		justify-content: center;
+		height: 200px;
+		display: flex;
+	}
+	h1
+	{
+		margin-top: 15px;
+		margin-left: 50px;
+		margin-right: 50px;
+		font-family: Helvetica;
+		color: #fff;
+	}
+	.footer a 
+	{
+		text-decoration: none;
+		font-family: Helvetica;
+		color: #fff;
+		padding: 10px;
+		flex-direction: column;
+		display: flex;
+		text-align: center;
+		transition: font-size 0.5s ease;
+	}
+	.footer a::before
+	{
+		content: '';
+		position: relative;
+		transform: translate(-50%, -50%);
+		width: 0px;
+		height: 2px;
+		left: 50%;
+		bottom: -25px;
+		background: #fff;
+		transition-duration: 0.5s;
+	}
+	.footer a:hover::before
+	{
+		width: 100px;
+		background: radial-gradient(white, darkred);
+	}
+	.footer a:hover
+	{
+
+		font-size: 20px;
+		/*-webkit-text-stroke-width: 1px;
+    	-webkit-text-stroke-color: darkred;*/
+	}
+	img
+	{
+		position: absolute;
+		margin-bottom: 25px;
+		margin-top: 25px;
+		border-radius: 5%;
+		margin-left: 25px;
+		height: 150px;
+		width: 200px;
+		align-self: left;
+		/*transition: height 0.5s ease, width 0.5s ease;*/
+		transition: transform 0.5s ease;
+
+	}
+	img:hover
+	{
+		transform: scale(1.1);
+		/*height: 165px;
+		width: 220px;*/
+
+	}
+</style>
+
+</html>

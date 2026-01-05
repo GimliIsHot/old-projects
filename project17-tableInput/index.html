@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+  </head>
+
+  <body>
+
+    <div>
+      <form id="garbageform">
+        <label for="fname">Vārds</label>
+        <input type="text" id="fname" placeholder="Tavs vārds (ja tev tāds ir)..">
+
+        <label for="lname">Uzvārds</label>
+        <input type="text" id="lname" placeholder="Tavs uzvārds">
+
+        <label for="lname">Mīļākā krāsa</label>
+        <input type="text" id="krasa" placeholder="tava mīļākā krāsa..">
+
+        <label for="valsts">Valsts (nosacīti)</label>
+          <select id="valsts">
+            <option value="Esmu immigrants">Esmu immigrants</option>
+            <option value="Jarika Mājas">Jarika Mājas</option>
+            <option value="подъезд">подъезд</option>
+            <option value="Šķūnis">Šķūnis</option>
+            <option value="KURZEME">KURZEME</option>
+            <option value="SCOTTLAND">SCOTTLAND</option>
+            <option value="Latvija">Latvija</option>
+            <option value="SCOTTLAND v2">SCOTTLAND v2</option>
+            <option value="Igaunija (ew)">Igaunija (ew)</option>
+            <option value="Lietuva">Lietuva</option>
+          </select>
+      
+        <input id="pievienot" class="garbagebutton" type="submit" value="Pievienot Tabulai">
+        <button id="saglabat" class="garbagebutton" onclick="savetext()">Saglabāt kā txt</button>
+      </form>
+    </div>
+
+    <table id="garbagetable">
+      <thead>
+          <tr>
+              <th>Vārds</th>
+              <th>Uzvārds</th>
+              <th>Mīļākā krāsa</th>
+              <th>Valsts</th>
+          </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+
+ </body>
+
+</html>
+
+<style>
+
+  table 
+  {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow-y: auto;
+  }
+
+  th, td 
+  {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+
+  th 
+  {
+    background-color: #4CAF50;
+    color: white;
+  }
+
+  input[type=text], select 
+  {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    border: 1px solid dimgray;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+
+  .garbagebutton
+  {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: 1px solid dimgray;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.5s ease-out;  /*smooth operator*/
+  }
+
+  .garbagebutton:hover
+  {
+    background-color: #45a049;
+  }
+
+  div 
+  {
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+
+    font-weight: bold;
+    border: 1px solid dimgray;
+  }
+  body
+  {
+    font-family: Helvetica;
+    background-color: dimgray;
+  }
+
+</style>
+
+<script>
+  document.getElementById("garbageform").addEventListener("submit", function(event) 
+  {
+  event.preventDefault();
+
+    var vards = document.getElementById("fname").value;
+    var uzvards = document.getElementById("lname").value;
+    var krasa = document.getElementById("krasa").value;
+    var valsts = document.getElementById("valsts").value;
+
+    var table = document.getElementById("garbagetable").getElementsByTagName('tbody')[0];
+    var newRow = table.insertRow(table.rows.length);
+    var cell1 = newRow.insertCell(0);
+    var cell2 = newRow.insertCell(1);
+    var cell3 = newRow.insertCell(2);
+    var cell4 = newRow.insertCell(3);
+    cell1.innerHTML = vards;
+    cell2.innerHTML = uzvards;
+    cell3.innerHTML = krasa;
+    cell4.innerHTML = valsts;
+
+    document.getElementById("garbageform").reset();
+  });
+
+  function savetext() 
+    {
+      var rows = document.querySelectorAll("#garbagetable tbody tr");
+
+      var textToSave = [];
+
+      rows.forEach(function(row) {
+      var cells = row.querySelectorAll("td");
+      var rowData = [];
+    
+      cells.forEach(function(cell) {
+      rowData.push(cell.textContent.trim());
+      });
+    
+      textToSave.push("Vārds: " + rowData[0]);
+      textToSave.push("Uzvārds: " + rowData[1]);
+      textToSave.push("Krāsa: " + rowData[2]);
+      textToSave.push("Valsts: " + rowData[3] + "\n");
+      });
+
+      var textstring = textToSave.join("\n");
+
+      var file = new Blob([textstring], {type: "text/plain"});
+      var anchor = document.createElement("a"); //hyperlink strunts
+      anchor.href = URL.createObjectURL(file);
+
+      anchor.download = "upload.txt";
+      anchor.click();
+    }
+</script>
